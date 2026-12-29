@@ -69,6 +69,9 @@ if [[ `uname` =~ "Darwin" ]]; then
   ssh-add --apple-use-keychain ~/.ssh/id_ed25519
 fi
 
+# Install Claude Code plugins
+"$CURRENT_DIR/claude-plugins.sh"
+
 # Refresh the current terminal with the newly installed configuration
 exec zsh
 
