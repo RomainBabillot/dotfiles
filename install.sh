@@ -70,11 +70,7 @@ if [[ `uname` =~ "Darwin" ]]; then
 fi
 
 # Install Claude Code plugins
-if command -v claude >/dev/null 2>&1; then
-  echo "-----> Installing Claude Code plugin 'superpowers'..."
-  claude plugin marketplace add anthropics/claude-plugins-official
-  claude plugin install superpowers@claude-plugins-official
-fi
+"$CURRENT_DIR/claude-plugins.sh"
 
 # Refresh the current terminal with the newly installed configuration
 exec zsh
